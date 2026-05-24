@@ -1,0 +1,28 @@
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+service_account.json
+ai-solutions-1506-*.json
+*.json.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env.local
+
+# Node
+node_modules/
+.next/
+dist/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Logs & temp
+*.log
+tmp/
